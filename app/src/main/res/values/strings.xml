@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CareerBridge</string>
+    <string name="toolbar_subtitle">Online Job Portal</string>
+    <string name="registration_heading">Job Seeker Registration</string>
+    <string name="registration_subheading">Complete your candidate profile to receive matching role alerts and submit applications.</string>
+
+    <string name="hint_full_name">Full Name</string>
+    <string name="hint_email">Email ID</string>
+    <string name="hint_mobile">Mobile Number</string>
+    <string name="helper_mobile">Enter 10-digit mobile number</string>
+    <string name="hint_qualification">Educational Qualification</string>
+
+    <string name="label_technical_skills">Technical Skills</string>
+    <string name="helper_technical_skills">Select one or more skills, or add custom skills below.</string>
+    <string name="hint_custom_skill">Add another skill (e.g. Docker)</string>
+    <string name="action_add">Add</string>
+
+    <string name="label_experience_level">Experience Level</string>
+    <string name="exp_fresher">Fresher</string>
+    <string name="exp_junior">1–2 Years</string>
+    <string name="exp_mid">3–5 Years</string>
+    <string name="exp_senior">5+ Years</string>
+
+    <string name="action_reset">Reset</string>
+    <string name="action_submit">Submit Application</string>
+    <string name="action_edit">Edit Details</string>
+    <string name="action_new">New Entry</string>
+
+    <string name="summary_title">Applicant Profile Submitted</string>
+    <string name="applicant_id_format">Applicant ID: %1$s</string>
+    <string name="mobile_display_format">+91 %1$s</string>
+    <string name="submitted_at_format">Submitted on %1$s</string>
+
+    <string name="label_full_name">Full Name</string>
+    <string name="label_email">Email ID</string>
+    <string name="label_mobile">Mobile Number</string>
+    <string name="label_qualification">Educational Qualification</string>
+
+    <string name="error_name_required">Full name is required</string>
+    <string name="error_name_invalid">Enter a valid name (2–60 alphabetic characters)</string>
+    <string name="error_email_required">Email ID is required</string>
+    <string name="error_email_invalid">Enter a valid email address</string>
+    <string name="error_mobile_required">Mobile number is required</string>
+    <string name="error_mobile_invalid">Enter a valid 10-digit mobile number</string>
+    <string name="error_qualification_required">Please select your educational qualification</string>
+    <string name="error_skills_required">Select or add at least one technical skill</string>
+    <string name="error_experience_required">Please select your experience level</string>
+    <string name="error_empty_custom_skill">Enter a skill name before adding</string>
+
+    <string name="snackbar_validation_error">Please review the highlighted fields</string>
+    <string name="snackbar_submit_success">Application submitted successfully</string>
+    <string name="snackbar_form_cleared">Registration form cleared</string>
+
+    <string-array name="educational_qualifications">
+        <item>B.Tech / B.E. (Computer Science)</item>
+        <item>B.Tech / B.E. (Information Technology)</item>
+        <item>B.Sc (Computer Science)</item>
+        <item>BCA (Bachelor of Computer Applications)</item>
+        <item>M.Tech / M.E.</item>
+        <item>MCA (Master of Computer Applications)</item>
+        <item>MBA</item>
+        <item>Diploma in Engineering</item>
+    </string-array>
+
+    <string-array name="preset_technical_skills">
+        <item>Java</item>
+        <item>Android SDK</item>
+        <item>Material Design</item>
+        <item>SQL / Room</item>
+        <item>REST APIs</item>
+        <item>Git</item>
+        <item>Firebase</item>
+        <item>Python</item>
+    </string-array>
+</resources>
